@@ -180,7 +180,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   padding: calc(var(--topo) + 64px) var(--gutter) 72px;
 }
 .capitulo__foto { position: relative; z-index: 1; width: min(72vw, 360px, 32svh); aspect-ratio: 4 / 5; overflow: hidden; }
-.capitulo__foto img { width: 100%; height: 100%; object-fit: cover; }
+.capitulo__foto img, .capitulo__foto video { width: 100%; height: 100%; object-fit: cover; }
+.capitulo__foto video { position: absolute; inset: 0; }
 .capitulo__texto { position: relative; z-index: 1; max-width: 460px; display: grid; gap: 14px; text-align: left; }
 .capitulo__num { font: 400 22px/1 var(--serif); color: var(--ink-2); }
 .capitulo__num span { color: var(--nude); }
@@ -194,7 +195,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .capitulo__texto { justify-self: start; }
 }
 
-.motion .capitulos { height: 360svh; }
+.motion .capitulos { height: 480svh; }
 .motion .capitulos__palco { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .motion .capitulo { position: absolute; inset: 0; min-height: 0; visibility: hidden; transition: visibility 0s 0.9s; }
 .motion .capitulo.ativo { visibility: visible; transition: none; }
@@ -202,8 +203,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .motion .capitulo.ativo .capitulo__fundo { opacity: 1; }
 .motion .capitulo__foto { clip-path: inset(14% 10% 14% 10%); opacity: 0; transition: clip-path 1s var(--ease), opacity 0.6s; }
 .motion .capitulo.ativo .capitulo__foto { clip-path: inset(0); opacity: 1; }
-.motion .capitulo__foto img { transform: scale(1.14); transition: transform 1.4s var(--ease); }
-.motion .capitulo.ativo .capitulo__foto img { transform: scale(1); }
+.motion .capitulo__foto img, .motion .capitulo__foto video { transform: scale(1.14); transition: transform 1.4s var(--ease); }
+.motion .capitulo.ativo .capitulo__foto img, .motion .capitulo.ativo .capitulo__foto video { transform: scale(1); }
 .motion .capitulo__texto > * { opacity: 0; transform: translateY(22px); filter: blur(6px); transition: opacity 0.5s, transform 0.5s, filter 0.5s; }
 .motion .capitulo.ativo .capitulo__texto > * { opacity: 1; transform: none; filter: blur(0); transition: opacity 0.8s var(--ease), transform 0.8s var(--ease), filter 0.8s var(--ease); }
 .motion .capitulo.ativo .capitulo__texto > :nth-child(2) { transition-delay: 0.1s; }
@@ -336,6 +337,30 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .motion .galeria__palco { position: sticky; top: 0; height: 100svh; align-content: center; padding: calc(var(--topo) + 16px) 0 32px; overflow: hidden; }
 .motion .galeria__trilho { overflow: visible; scroll-snap-type: none; transform: translate3d(var(--x, 0px), 0, 0); will-change: transform; }
+
+/* ---------- 7b. depoimentos ---------- */
+.depoimentos { --nude: #8f4b56; padding: clamp(96px, 12vw, 150px) var(--gutter); background: var(--bg-2); }
+.depoimentos__grade { max-width: 1240px; margin: 0 auto; display: grid; gap: clamp(40px, 5vw, 64px); }
+.depoimentos__cabeca { display: grid; gap: 18px; max-width: 720px; }
+.depoimentos__cabeca h2 { font-size: clamp(36px, 4.2vw, 64px); text-wrap: balance; }
+.depoimentos__lista { columns: 1; column-gap: clamp(16px, 2vw, 24px); }
+.depo { break-inside: avoid; margin-bottom: clamp(16px, 2vw, 24px); }
+.depo figure {
+  margin: 0; padding: clamp(24px, 2.6vw, 34px); display: grid; gap: 22px;
+  background: var(--bg); border: 1px solid var(--line);
+}
+.depo blockquote { margin: 0; position: relative; padding-top: 34px; }
+.depo blockquote::before {
+  content: '“'; position: absolute; top: -10px; left: -2px;
+  font: 400 64px/1 var(--serif); color: var(--nude);
+}
+.depo blockquote p { font-size: 16px; line-height: 1.65; color: var(--ink-2); }
+.depo--destaque blockquote p { font: 400 clamp(18px, 1.7vw, 24px)/1.5 var(--serif); color: var(--ink); }
+.depo figcaption { display: flex; align-items: baseline; gap: 10px; padding-top: 18px; border-top: 1px solid var(--line); }
+.depo__nome { font: 400 20px/1.2 var(--serif); color: var(--ink); }
+.depo__fonte { font: 600 11px/1.4 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--nude); }
+@media (min-width: 700px) { .depoimentos__lista { columns: 2; } }
+@media (min-width: 1100px) { .depoimentos__lista { columns: 3; } }
 
 /* ---------- 8. dúvidas ---------- */
 .faq { padding: clamp(96px, 12vw, 150px) var(--gutter); min-height: 100svh; display: grid; align-items: center; }

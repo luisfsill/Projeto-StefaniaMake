@@ -23,6 +23,28 @@ function scene(el: HTMLElement | null, update: Scene['update'], prepare?: Scene[
   if (el) scenes.push({ el, update, prepare });
 }
 
+// Vídeo criado sob demanda: um <video> no HTML pesa no carregamento mesmo com preload="none".
+function videoDe(fig: HTMLElement, controles: boolean): HTMLVideoElement {
+  const atual = fig.querySelector('video');
+  if (atual) return atual;
+  const img = fig.querySelector('img');
+  const v = document.createElement('video');
+  Object.assign(v, { muted: true, loop: !controles, playsInline: true, controls: controles, preload: controles ? 'none' : 'auto' });
+  v.setAttribute('aria-label', img?.alt ?? '');
+  if (img) v.poster = img.currentSrc || img.src;
+  v.src = fig.dataset.video ?? '';
+  fig.append(v);
+  return v;
+}
+
+// Sem animação (reduced-motion): o vídeo aparece com controles e não toca sozinho.
+if (!root.classList.contains('motion')) {
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { videoDe(e.target as HTMLElement, true); io.unobserve(e.target); }
+  }), { rootMargin: '300px' });
+  document.querySelectorAll<HTMLElement>('[data-video]').forEach((f) => io.observe(f));
+}
+
 if (root.classList.contains('motion')) {
   // Noivas: um capítulo ativo por vez, barra de progresso por capítulo.
   const cap = document.querySelector<HTMLElement>('[data-scene="capitulos"]');
@@ -35,6 +57,13 @@ if (root.classList.contains('motion')) {
       const idx = Math.min(chapters.length - 1, Math.floor(f));
       if (idx !== active) {
         chapters.forEach((c, i) => c.classList.toggle('ativo', i === idx));
+        // vídeo só é criado e toca quando o capítulo dele está na tela
+        chapters.forEach((c, i) => {
+          const fig = c.querySelector<HTMLElement>('[data-video]');
+          if (!fig) return;
+          if (i === idx) videoDe(fig, false).play().catch(() => {});
+          else fig.querySelector('video')?.pause();
+        });
         active = idx;
       }
       bars.forEach((b, i) => b.style.setProperty('--f', clamp(f - i).toFixed(3)));
