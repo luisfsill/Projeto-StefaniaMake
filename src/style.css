@@ -179,7 +179,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   display: grid; align-content: center; justify-items: center; gap: 28px;
   padding: calc(var(--topo) + 64px) var(--gutter) 72px;
 }
-.capitulo__foto { position: relative; z-index: 1; width: min(72vw, 360px); aspect-ratio: 4 / 5; overflow: hidden; }
+.capitulo__foto { position: relative; z-index: 1; width: min(72vw, 360px, 32svh); aspect-ratio: 4 / 5; overflow: hidden; }
 .capitulo__foto img { width: 100%; height: 100%; object-fit: cover; }
 .capitulo__texto { position: relative; z-index: 1; max-width: 460px; display: grid; gap: 14px; text-align: left; }
 .capitulo__num { font: 400 22px/1 var(--serif); color: var(--ink-2); }
@@ -319,15 +319,20 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .galeria__trilho li { flex: 0 0 auto; height: min(60svh, 560px); scroll-snap-align: start; overflow: hidden; }
 .galeria__trilho img { height: 100%; width: auto; object-fit: cover; transition: transform 0.6s var(--ease); }
 .galeria__trilho li:hover img { transform: scale(1.03); }
-.galeria__mais { width: min(70vw, 340px); border: 1px solid var(--line); }
-.galeria__mais a {
-  height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: 14px;
-  padding: 28px; text-decoration: none; transition: background-color 0.3s;
+.galeria__mais {
+  width: min(72vw, 340px); border: 1px solid var(--line);
+  background: radial-gradient(120% 70% at 100% 0%, rgba(226, 170, 164, 0.16), transparent 60%), var(--bg-2);
 }
-.galeria__mais a:hover { background: var(--bg-2); }
-.galeria__mais-titulo { font: 400 clamp(26px, 2.4vw, 36px)/1.1 var(--serif); }
-.galeria__mais-seta { font-size: 28px; color: var(--nude); transition: transform 0.3s var(--ease); }
-.galeria__mais a:hover .galeria__mais-seta { transform: translateX(6px); }
+.galeria__mais a {
+  height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;
+  padding: clamp(22px, 2.4vw, 32px); text-decoration: none; color: var(--ink);
+}
+.galeria__mais-topo { display: flex; align-items: center; gap: 10px; color: var(--nude); }
+.galeria__mais-corpo { display: grid; gap: 12px; }
+.galeria__mais-titulo { font: 400 clamp(28px, 2.6vw, 38px)/1.08 var(--serif); text-wrap: balance; }
+.galeria__mais-handle { font: 600 15px/1.3 var(--sans); color: var(--nude); }
+.galeria__mais-cta { align-self: flex-start; gap: 10px; }
+.galeria__mais a:hover .galeria__mais-cta { border-color: var(--nude); color: var(--nude); }
 
 .motion .galeria__palco { position: sticky; top: 0; height: 100svh; align-content: center; padding: calc(var(--topo) + 16px) 0 32px; overflow: hidden; }
 .motion .galeria__trilho { overflow: visible; scroll-snap-type: none; transform: translate3d(var(--x, 0px), 0, 0); will-change: transform; }
@@ -363,12 +368,28 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (min-width: 900px) { .contatos { grid-template-columns: repeat(4, 1fr); text-align: left; } .contatos a { justify-self: start; } }
 
 .rodape {
-  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
-  padding: 24px var(--gutter) 96px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-2);
+  padding: clamp(56px, 7vw, 88px) var(--gutter) 96px; border-top: 1px solid var(--line);
+  background: var(--bg-2); color: var(--ink-2); font-size: 15px; line-height: 1.6;
 }
-.rodape a { padding: 12px 0; text-decoration: none; }
+.rodape__grade { max-width: 1240px; margin: 0 auto; display: grid; gap: 40px; }
+.rodape__marca { display: grid; gap: 12px; max-width: 340px; }
+.rodape__nome { font: 400 clamp(26px, 2.4vw, 34px)/1.1 var(--serif); color: var(--ink); }
+.rodape__nome em { font-style: italic; color: var(--nude); }
+.rodape__bloco { display: grid; gap: 10px; align-content: start; justify-items: start; }
+.rodape__bloco .eyebrow { margin-bottom: 4px; }
+.rodape address { font-style: normal; }
+.rodape__links { display: grid; grid-template-columns: repeat(2, auto); gap: 2px 32px; }
+.rodape a { color: var(--ink); text-decoration: none; padding: 4px 0; transition: color 0.2s; }
 .rodape a:hover { color: var(--nude); }
-@media (min-width: 900px) { .rodape { padding-bottom: 24px; } }
+.rodape__base {
+  max-width: 1240px; margin: clamp(40px, 5vw, 64px) auto 0; padding-top: 20px; border-top: 1px solid var(--line);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; font-size: 13px;
+  padding-right: 72px; /* não fica embaixo do botão fixo do WhatsApp */
+}
+@media (min-width: 900px) {
+  .rodape { padding-bottom: 32px; }
+  .rodape__grade { grid-template-columns: 1.4fr 1fr 1fr; }
+}
 
 .zap {
   position: fixed; right: 18px; bottom: 18px; z-index: 40;
