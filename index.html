@@ -1,17 +1,363 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/dist/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Stefânia Makke</title>
-    <!-- Fontes do Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maquiadora em Piumhi | Noivas e Social · Stefânia Carvalho</title>
+    <meta name="description" content="Maquiadora em Piumhi e região: noiva com 3 horas de atendimento e teste preview por R$ 800, social R$ 180, blindada e noiva civil. Agende pelo WhatsApp." />
+    <!-- %SITE_URL% vem do vite.config.ts; sem domínio definido, as tags com ele são removidas no build -->
+    <link rel="canonical" href="%SITE_URL%/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#FBEFEC" />
+    <meta name="geo.region" content="BR-MG" />
+    <meta name="geo.placename" content="Piumhi" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Stefânia Carvalho Make Up" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:title" content="Maquiadora em Piumhi | Stefânia Carvalho Make Up" />
+    <meta property="og:description" content="Maquiagem de noiva com 3 horas de atendimento e teste preview por R$ 800, social R$ 180, blindada e noiva civil em Piumhi e região." />
+    <meta property="og:image" content="%SITE_URL%/img/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Noiva e noivo no altar com maquiagem de Stefânia Carvalho" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      document.documentElement.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BeautySalon",
+            "@id": "%SITE_URL%/#negocio",
+            "name": "Stefânia Carvalho Make Up",
+            "alternateName": ["Maquiadora Piumhi - Stefania Maquiagem Noivas e Madrinhas", "Stefânia Make"],
+            "description": "Maquiadora em Piumhi e região: maquiagem de noiva, noiva civil, teste de noiva civil, maquiagem social e blindada para madrinhas e convidadas.",
+            "url": "%SITE_URL%/",
+            "image": "%SITE_URL%/img/share.jpg",
+            "logo": "%SITE_URL%/img/logo-632.webp",
+            "telephone": "+55-37-99917-4294",
+            "email": "stephanyamakke@gmail.com",
+            "priceRange": "R$ 160 – R$ 800",
+            "currenciesAccepted": "BRL",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "R. José Ferreira de Moraes, 107 – Nova Esperança (Santa Clara 2)",
+              "addressLocality": "Piumhi",
+              "addressRegion": "MG",
+              "addressCountry": "BR"
+            },
+            "hasMap": "https://www.google.com/maps/search/?api=1&query=R.+Jos%C3%A9+Ferreira+de+Moraes,+107,+Nova+Esperan%C3%A7a,+Piumhi+-+MG",
+            "areaServed": { "@type": "City", "name": "Piumhi" },
+            "founder": { "@type": "Person", "name": "Stefânia Carvalho", "jobTitle": "Maquiadora" },
+            "sameAs": ["https://www.instagram.com/stefaniamake/", "https://www.google.com/maps?cid=3444573577851567478"],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Maquiagem",
+              "itemListElement": [
+                { "@type": "Offer", "price": "800", "priceCurrency": "BRL", "itemOffered": { "@type": "Service", "name": "Maquiagem de noiva", "description": "3 horas de atendimento no dia do casamento, teste preview de maquiagem incluso e assessoria para vestir a noiva. Hora extra R$ 200. Fora de Piumhi, taxa de deslocamento." } },
+                { "@type": "Offer", "price": "180", "priceCurrency": "BRL", "itemOffered": { "@type": "Service", "name": "Maquiagem social", "description": "45 minutos, no espaço da maquiadora." } },
+                { "@type": "Offer", "price": "200", "priceCurrency": "BRL", "itemOffered": { "@type": "Service", "name": "Maquiagem blindada" } },
+                { "@type": "Offer", "price": "200", "priceCurrency": "BRL", "itemOffered": { "@type": "Service", "name": "Maquiagem de noiva civil", "description": "1 hora de atendimento. Não inclui making of nem ajuda para vestir." } },
+                { "@type": "Offer", "price": "160", "priceCurrency": "BRL", "itemOffered": { "@type": "Service", "name": "Teste de noiva civil" } }
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "%SITE_URL%/#site",
+            "url": "%SITE_URL%/",
+            "name": "Stefânia Carvalho Make Up",
+            "inLanguage": "pt-BR",
+            "publisher": { "@id": "%SITE_URL%/#negocio" }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "%SITE_URL%/#duvidas",
+            "mainEntity": [
+              { "@type": "Question", "name": "Quanto custa a maquiagem de noiva em Piumhi?", "acceptedAnswer": { "@type": "Answer", "text": "O pacote de noiva custa R$ 800 e inclui 3 horas de atendimento no dia do casamento, maquiagem com produtos de alta fixação, teste preview de maquiagem e assessoria para vestir a noiva. Cada hora a mais custa R$ 200." } },
+              { "@type": "Question", "name": "Quais são as formas de pagamento do contrato de noiva?", "acceptedAnswer": { "@type": "Answer", "text": "50% na assinatura do contrato e 50% até 2 dias antes da cerimônia. Se preferir, você pode ir pagando por mês até a data do casamento." } },
+              { "@type": "Question", "name": "Posso incluir minha mãe ou uma madrinha no atendimento?", "acceptedAnswer": { "@type": "Answer", "text": "Pode. Se sobrar tempo nas 3 horas do contrato, outra pessoa entra no atendimento sem custo extra. O que passar das 3 horas é cobrado a R$ 200 por hora." } },
+              { "@type": "Question", "name": "Quanto custa uma maquiagem social?", "acceptedAnswer": { "@type": "Answer", "text": "A maquiagem social custa R$ 180, leva cerca de 45 minutos e é feita no meu espaço em Piumhi. A maquiagem blindada custa R$ 200, a noiva civil R$ 200 (1 hora) e o teste de noiva civil, R$ 160." } },
+              { "@type": "Question", "name": "Onde fica o espaço da Stefânia Carvalho?", "acceptedAnswer": { "@type": "Answer", "text": "Na R. José Ferreira de Moraes, 107, bairro Nova Esperança (Santa Clara 2), em Piumhi-MG. Abrir a rota no Google Maps." } },
+              { "@type": "Question", "name": "Como agendar a maquiagem?", "acceptedAnswer": { "@type": "Answer", "text": "Pelo WhatsApp (37) 99917-4294. Para noivas, mande a data e a cidade ou a localização exata do casamento para eu confirmar a agenda. Fora de Piumhi é cobrada taxa de deslocamento." } }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+      <nav class="topo__nav" aria-label="Seções">
+        <a href="#noivas">Noivas</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn--linha btn--sm" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20vi%20seu%20site%20e%20quero%20agendar%20uma%20maquiagem." target="_blank" rel="noopener">Agendar</a>
+    </header>
+
+    <main id="conteudo">
+      <!-- 1. Abertura -->
+      <section class="hero claro" id="inicio">
+        <div class="hero__conteudo">
+          <img class="hero__logo" src="/img/logo-632.webp" srcset="/img/logo-316.webp 316w, /img/logo-440.webp 440w, /img/logo-632.webp 632w" sizes="(min-width: 900px) 300px, 220px" alt="Logo Stefânia Carvalho Make Up" width="632" height="402" fetchpriority="high" />
+          <p class="eyebrow hero__eyebrow">Stefânia Carvalho · maquiadora em Piumhi-MG</p>
+          <h1 class="hero__titulo"><span class="w" style="--i:0">Maquiagem</span> <span class="w" style="--i:1">para</span> <em class="w" style="--i:2">noivas</em> <span class="w" style="--i:3">em</span> <span class="w" style="--i:4">Piumhi</span> <span class="w" style="--i:5">e</span> <span class="w" style="--i:6">região</span></h1>
+          <p class="hero__texto">3 horas de atendimento no dia do casamento por R$&nbsp;800, com produtos de alta fixação e ajuda para vestir a noiva, incluso teste preview de maquiagem. Maquiagem social a partir de R$&nbsp;180.</p>
+          <div class="hero__acoes">
+            <a class="btn btn--cheio" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20quero%20reservar%20a%20data%20do%20meu%20casamento." target="_blank" rel="noopener">Reservar minha data</a>
+            <a class="btn btn--linha" href="#noivas">Ver o atendimento de noiva</a>
+          </div>
+        </div>
+        <div class="hero__rolar" aria-hidden="true"><span></span></div>
+      </section>
+
+      <!-- 2. Noivas: capítulos fixos -->
+      <section class="capitulos" id="noivas" data-scene="capitulos" aria-labelledby="noivas-titulo">
+        <div class="capitulos__palco">
+          <h2 class="eyebrow capitulos__titulo" id="noivas-titulo">O dia da noiva</h2>
+
+          <article class="capitulo" data-i="0">
+            <div class="capitulo__fundo" aria-hidden="true"><img src="/img/g-coroa-blur.webp" alt="" width="240" height="322" loading="lazy" decoding="async" /></div>
+            <figure class="capitulo__foto">
+              <img src="/img/g-coroa-480.webp" srcset="/img/g-coroa-480.webp 480w, /img/g-coroa-960.webp 953w" sizes="(min-width: 900px) 34vw, 70vw" alt="Noiva com tiara de cristais, olhos esfumados em marrom e batom nude" width="953" height="1280" loading="lazy" decoding="async" />
+            </figure>
+            <div class="capitulo__texto">
+              <p class="capitulo__num"><span>01</span> / 03</p>
+              <h3>Maquiagem no dia do casamento</h3>
+              <p>Produtos de altíssima qualidade, escolhidos pela resistência: a pele aguenta a emoção da cerimônia, o calor da festa e as fotos até o fim da noite.</p>
+            </div>
+          </article>
+
+          <article class="capitulo" data-i="1">
+            <div class="capitulo__fundo" aria-hidden="true"><img src="/img/cap-vestido-blur.webp" alt="" width="240" height="258" loading="lazy" decoding="async" /></div>
+            <figure class="capitulo__foto">
+              <img src="/img/cap-vestido-480.webp" srcset="/img/cap-vestido-480.webp 480w, /img/cap-vestido-960.webp 960w" sizes="(min-width: 900px) 34vw, 70vw" alt="Noiva de costas na igreja, com véu longo e buquê de flores brancas" width="1191" height="1280" loading="lazy" decoding="async" />
+            </figure>
+            <div class="capitulo__texto">
+              <p class="capitulo__num"><span>02</span> / 03</p>
+              <h3>Assessoria para vestir a noiva</h3>
+              <p>Fico com você na hora do vestido, do véu e dos últimos ajustes, e ajudo no que precisar até a saída para a cerimônia.</p>
+            </div>
+          </article>
+
+          <article class="capitulo" data-i="2">
+            <div class="capitulo__fundo" aria-hidden="true"><img src="/img/cap-igreja-blur.webp" alt="" width="240" height="236" loading="lazy" decoding="async" /></div>
+            <figure class="capitulo__foto">
+              <img src="/img/cap-igreja-480.webp" srcset="/img/cap-igreja-480.webp 480w, /img/cap-igreja-960.webp 960w" sizes="(min-width: 900px) 34vw, 70vw" alt="Noiva e noivo abraçados no altar depois da cerimônia" width="1242" height="1219" loading="lazy" decoding="async" />
+            </figure>
+            <div class="capitulo__texto">
+              <p class="capitulo__num"><span>03</span> / 03</p>
+              <h3>Três horas de atendimento só para você</h3>
+              <p>O contrato de R$&nbsp;800 inclui 3 horas. Se sobrar tempo, dá para incluir sua mãe ou uma madrinha, desde que tudo caiba nessas 3 horas. Cada hora a mais custa R$&nbsp;200.</p>
+            </div>
+          </article>
+
+          <div class="capitulos__barra" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+      </section>
+
+      <!-- 3. Contrato e pagamento (o véu: fundo claro) -->
+      <section class="contrato claro" id="contrato" aria-labelledby="contrato-titulo">
+        <div class="contrato__grade">
+          <figure class="contrato__foto">
+            <img src="/img/g-renda-480.webp" srcset="/img/g-renda-480.webp 480w, /img/g-renda-960.webp 960w" sizes="(min-width: 900px) 38vw, 90vw" alt="Noiva com vestido de renda tocando o rosto, maquiagem em tons de pêssego" width="1124" height="1280" loading="lazy" decoding="async" />
+          </figure>
+          <div class="contrato__texto">
+            <p class="eyebrow">Contrato de noiva</p>
+            <h2 id="contrato-titulo">Como funciona o pagamento</h2>
+            <p class="contrato__valor"><strong>R$&nbsp;800</strong><span>3 horas de atendimento no dia do casamento + teste preview de maquiagem</span></p>
+            <ol class="pagamento">
+              <li><strong>50%</strong><span>na assinatura do contrato</span></li>
+              <li><strong>50%</strong><span>até 2 dias antes da cerimônia</span></li>
+              <li><strong>ou mês a mês</strong><span>se preferir, você vai pagando por mês até a data</span></li>
+            </ol>
+            <p class="contrato__nota">Hora extra: R$&nbsp;200 · fora de Piumhi, taxa de deslocamento</p>
+            <a class="btn btn--cheio" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20quero%20reservar%20a%20data%20do%20meu%20casamento%20(pacote%20de%203%20horas)." target="_blank" rel="noopener">Reservar minha data</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Frase que acende com a rolagem -->
+      <section class="frase" data-scene="palavras" aria-labelledby="frase-titulo">
+        <div class="frase__palco">
+          <h2 class="eyebrow" id="frase-titulo">O que eu acredito</h2>
+          <p class="frase__texto" data-words>Do primeiro abraço ao último brinde, sua maquiagem continua impecável. Nas fotos, quem aparece é você, ainda mais linda.</p>
+        </div>
+      </section>
+
+      <!-- 5. Serviços: tela dividida -->
+      <section class="servicos" id="servicos" data-scene="servicos" aria-labelledby="servicos-titulo">
+        <div class="servicos__cabeca">
+          <p class="eyebrow">Serviços e valores</p>
+          <h2 id="servicos-titulo">Maquiagem para cada ocasião</h2>
+        </div>
+        <div class="servicos__grade">
+          <div class="servicos__palco">
+          <div class="servicos__lista">
+            <article class="servico">
+              <img class="servico__foto" src="/img/social-480.webp" srcset="/img/social-480.webp 480w, /img/social-960.webp 773w" sizes="90vw" alt="Cliente com maquiagem social, pele bronzeada e olhos marcados" width="773" height="966" loading="lazy" decoding="async" />
+              <h3>Maquiagem social</h3>
+              <p class="servico__preco"><strong>R$&nbsp;180</strong><span>45 minutos · no meu espaço</span></p>
+              <p>Para formaturas, aniversários, madrinhas e convidadas. Você chega, senta e sai pronta em 45 minutos.</p>
+              <a class="btn btn--linha" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20quero%20agendar%20uma%20maquiagem%20social." target="_blank" rel="noopener">Agendar maquiagem social</a>
+            </article>
+            <article class="servico">
+              <img class="servico__foto" src="/img/blindada-480.webp" srcset="/img/blindada-480.webp 480w, /img/blindada-960.webp 720w" sizes="90vw" alt="Cliente sorrindo com maquiagem blindada e olhos esfumados em azul" width="720" height="1280" loading="lazy" decoding="async" />
+              <h3>Maquiagem blindada</h3>
+              <p class="servico__preco"><strong>R$&nbsp;200</strong></p>
+              <p>Fixação reforçada para quem vai enfrentar calor, pista de dança e muitas horas de festa sem retoque.</p>
+              <a class="btn btn--linha" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20quero%20agendar%20uma%20maquiagem%20blindada." target="_blank" rel="noopener">Agendar maquiagem blindada</a>
+            </article>
+            <article class="servico">
+              <img class="servico__foto" src="/img/civil-480.webp" srcset="/img/civil-480.webp 480w, /img/civil-960.webp 960w" sizes="90vw" alt="Noiva civil com cabelo ondulado e maquiagem luminosa" width="1024" height="1531" loading="lazy" decoding="async" />
+              <h3>Noiva civil</h3>
+              <p class="servico__preco"><strong>R$&nbsp;200</strong><span>1 hora</span></p>
+              <p>Para o casamento no cartório ou a cerimônia íntima: pele luminosa e um acabamento que fica bonito de perto. Não inclui making of nem ajuda para vestir.</p>
+              <a class="btn btn--linha" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20quero%20agendar%20uma%20maquiagem%20de%20noiva%20civil." target="_blank" rel="noopener">Agendar noiva civil</a>
+            </article>
+            <article class="servico">
+              <img class="servico__foto" src="/img/teste-480.webp" srcset="/img/teste-480.webp 480w, /img/teste-960.webp 960w" sizes="90vw" alt="Cliente com cabelo preso e maquiagem de teste de noiva civil em tons rosados" width="960" height="1280" loading="lazy" decoding="async" />
+              <h3>Teste de noiva civil</h3>
+              <p class="servico__preco"><strong>R$&nbsp;160</strong></p>
+              <p>Ensaiamos a maquiagem antes do casamento para acertar tons, cílios e acabamento. No dia, já sabemos o caminho.</p>
+              <a class="btn btn--linha" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20quero%20agendar%20um%20teste%20de%20noiva%20civil." target="_blank" rel="noopener">Agendar teste de noiva civil</a>
+            </article>
+          </div>
+          <div class="servicos__vitrine" aria-hidden="true">
+            <img src="/img/social-960.webp" alt="" width="773" height="966" loading="lazy" decoding="async" />
+            <img src="/img/blindada-960.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" />
+            <img src="/img/civil-960.webp" alt="" width="960" height="1435" loading="lazy" decoding="async" />
+            <img src="/img/teste-960.webp" alt="" width="960" height="1280" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Sobre -->
+      <section class="sobre claro" id="sobre" aria-labelledby="sobre-titulo">
+        <div class="sobre__grade">
+          <div class="sobre__texto">
+            <p class="eyebrow">Quem vai cuidar de você</p>
+            <h2 id="sobre-titulo">Stefânia Carvalho, maquiadora em Piumhi</h2>
+            <p>Atendo noivas, madrinhas e convidadas com um objetivo simples: você se olhar no espelho e se reconhecer, em sua melhor versão.</p>
+            <p>Cada maquiagem começa por uma conversa sobre a sua pele, o seu estilo e o seu evento. Depois vêm os produtos profissionais de alta fixação e as técnicas que garantem um resultado bonito na foto e ao vivo.</p>
+          </div>
+          <figure class="sobre__retrato">
+            <img src="/img/stefania-480.webp" srcset="/img/stefania-480.webp 480w, /img/stefania-960.webp 960w" sizes="(min-width: 900px) 34vw, 90vw" alt="Stefânia Carvalho segurando um pincel de maquiagem" width="1280" height="1268" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="sobre__trabalho">
+            <img src="/img/atendimento-480.webp" srcset="/img/atendimento-480.webp 480w, /img/atendimento-960.webp 960w" sizes="(min-width: 900px) 24vw, 90vw" alt="Stefânia aplicando sombra nos olhos de uma cliente" width="1600" height="1068" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- 7. Galeria: trilho horizontal -->
+      <section class="galeria" id="galeria" data-scene="trilho" aria-labelledby="galeria-titulo">
+        <div class="galeria__palco">
+          <div class="galeria__cabeca">
+            <p class="eyebrow">Galeria</p>
+            <h2 id="galeria-titulo">Clientes</h2>
+          </div>
+          <ul class="galeria__trilho" role="list">
+            <li><img src="/img/cap-olhos-480.webp" srcset="/img/cap-olhos-480.webp 480w, /img/cap-olhos-960.webp 882w" sizes="(min-width: 900px) 28vw, 64vw" alt="Cliente de olhos fechados mostrando a sombra dourada e a pele iluminada" width="882" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-espelho-480.webp" srcset="/img/g-espelho-480.webp 480w, /img/g-espelho-960.webp 960w" sizes="(min-width: 900px) 28vw, 64vw" alt="Noiva sorrindo pelo retrovisor do carro a caminho da cerimônia" width="1057" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-pink-480.webp" srcset="/img/g-pink-480.webp 480w, /img/g-pink-960.webp 938w" sizes="(min-width: 900px) 28vw, 64vw" alt="Convidada de vestido pink com maquiagem rosada" width="938" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-pele-480.webp" srcset="/img/g-pele-480.webp 480w, /img/g-pele-960.webp 737w" sizes="(min-width: 900px) 28vw, 64vw" alt="Cliente de cabelo longo com pele bronzeada e batom nude" width="737" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-branco-480.webp" srcset="/img/g-branco-480.webp 480w, /img/g-branco-960.webp 814w" sizes="(min-width: 900px) 28vw, 64vw" alt="Cliente ruiva de vestido branco com maquiagem leve" width="814" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-sorriso-480.webp" srcset="/img/g-sorriso-480.webp 480w, /img/g-sorriso-960.webp 960w" sizes="(min-width: 900px) 28vw, 64vw" alt="Cliente de cabelo cacheado sorrindo com olhos marcados" width="1104" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-lilas-480.webp" srcset="/img/g-lilas-480.webp 480w, /img/g-lilas-960.webp 916w" sizes="(min-width: 900px) 28vw, 64vw" alt="Cliente de blusa lilás com maquiagem iluminada" width="916" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-azul-480.webp" srcset="/img/g-azul-480.webp 480w, /img/g-azul-960.webp 960w" sizes="(min-width: 900px) 28vw, 64vw" alt="Cliente com olhos esfumados em azul-marinho" width="960" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-cachos-480.webp" srcset="/img/g-cachos-480.webp 480w, /img/g-cachos-960.webp 720w" sizes="(min-width: 900px) 28vw, 64vw" alt="Cliente de cabelo longo ondulado com blusa listrada e maquiagem rosada" width="720" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-ruiva-480.webp" srcset="/img/g-ruiva-480.webp 480w, /img/g-ruiva-960.webp 960w" sizes="(min-width: 900px) 28vw, 64vw" alt="Madrinha ruiva com trança lateral e batom vinho" width="969" height="1280" loading="lazy" decoding="async" /></li>
+            <li><img src="/img/g-verde-480.webp" srcset="/img/g-verde-480.webp 480w, /img/g-verde-960.webp 664w" sizes="(min-width: 900px) 28vw, 64vw" alt="Madrinha de vestido verde-esmeralda pronta para a festa" width="664" height="1280" loading="lazy" decoding="async" /></li>
+            <li class="galeria__mais">
+              <a href="https://www.instagram.com/stefaniamake/" target="_blank" rel="noopener">
+                <span class="eyebrow">Instagram</span>
+                <span class="galeria__mais-titulo">Mais trabalhos no @stefaniamake</span>
+                <span class="galeria__mais-seta" aria-hidden="true">→</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 8. Perguntas frequentes (cauda longa no Google) -->
+      <section class="faq claro" id="duvidas" aria-labelledby="faq-titulo">
+        <div class="faq__grade">
+          <div class="faq__cabeca">
+            <p class="eyebrow">Dúvidas</p>
+            <h2 id="faq-titulo">Perguntas sobre maquiagem em Piumhi</h2>
+            <a class="btn btn--linha" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20maquiagem." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+          </div>
+          <div class="faq__lista">
+            <details>
+              <summary>Quanto custa a maquiagem de noiva em Piumhi?</summary>
+              <p>O pacote de noiva custa R$&nbsp;800 e inclui 3 horas de atendimento no dia do casamento, maquiagem com produtos de alta fixação, teste preview de maquiagem e assessoria para vestir a noiva. Cada hora a mais custa R$&nbsp;200.</p>
+            </details>
+            <details>
+              <summary>Quais são as formas de pagamento do contrato de noiva?</summary>
+              <p>50% na assinatura do contrato e 50% até 2 dias antes da cerimônia. Se preferir, você pode ir pagando por mês até a data do casamento.</p>
+            </details>
+            <details>
+              <summary>Posso incluir minha mãe ou uma madrinha no atendimento?</summary>
+              <p>Pode. Se sobrar tempo nas 3 horas do contrato, outra pessoa entra no atendimento sem custo extra. O que passar das 3 horas é cobrado a R$&nbsp;200 por hora.</p>
+            </details>
+            <details>
+              <summary>Quanto custa uma maquiagem social?</summary>
+              <p>A maquiagem social custa R$&nbsp;180, leva cerca de 45 minutos e é feita no meu espaço em Piumhi. A maquiagem blindada custa R$&nbsp;200, a noiva civil R$&nbsp;200 (1 hora) e o teste de noiva civil, R$&nbsp;160.</p>
+            </details>
+            <details>
+              <summary>Onde fica o espaço da Stefânia Carvalho?</summary>
+              <p>Na R. José Ferreira de Moraes, 107, bairro Nova Esperança (Santa Clara 2), em Piumhi-MG. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Jos%C3%A9+Ferreira+de+Moraes,+107,+Nova+Esperan%C3%A7a,+Piumhi+-+MG" target="_blank" rel="noopener">Abrir a rota no Google Maps</a>.</p>
+            </details>
+            <details>
+              <summary>Como agendar a maquiagem?</summary>
+              <p>Pelo WhatsApp (37) 99917-4294. Para noivas, mande a data e a cidade ou a localização exata do casamento para eu confirmar a agenda. Fora de Piumhi é cobrada taxa de deslocamento.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Fechamento e contato -->
+      <section class="fim" id="contato" aria-labelledby="fim-titulo">
+        <div class="fim__fundo" aria-hidden="true"><img src="/img/noiva-carro-blur.webp" alt="" width="240" height="427" loading="lazy" decoding="async" /></div>
+        <div class="fim__conteudo">
+          <p class="eyebrow">Agenda aberta</p>
+          <h2 id="fim-titulo">Vamos marcar a <em>sua</em> data?</h2>
+          <p class="fim__texto">Me chame no WhatsApp com a data e a cidade ou o local exato do casamento. Respondo com a disponibilidade da agenda. Fora de Piumhi há taxa de deslocamento.</p>
+          <a class="btn btn--cheio" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20quero%20saber%20se%20a%20data%20do%20meu%20casamento%20est%C3%A1%20livre." target="_blank" rel="noopener">Consultar minha data no WhatsApp</a>
+          <ul class="contatos" role="list">
+            <li><span class="eyebrow">WhatsApp</span><a href="https://wa.me/5537999174294" target="_blank" rel="noopener">(37) 99917-4294</a></li>
+            <li><span class="eyebrow">Instagram</span><a href="https://www.instagram.com/stefaniamake/" target="_blank" rel="noopener">@stefaniamake</a></li>
+            <li><span class="eyebrow">E-mail</span><a href="mailto:stephanyamakke@gmail.com">stephanyamakke@gmail.com</a></li>
+            <li><span class="eyebrow">Espaço</span><a href="https://www.google.com/maps/search/?api=1&amp;query=R.+Jos%C3%A9+Ferreira+de+Moraes,+107,+Nova+Esperan%C3%A7a,+Piumhi+-+MG" target="_blank" rel="noopener">R. José Ferreira de Moraes, 107 – Nova Esperança (Santa Clara 2), Piumhi-MG</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p>© 2026 Stefânia Carvalho Make Up · R. José Ferreira de Moraes, 107 – Nova Esperança (Santa Clara 2), Piumhi-MG · <a href="https://www.google.com/maps?cid=3444573577851567478" target="_blank" rel="noopener">Ver no Google</a></p>
+      <a href="#inicio">Voltar ao topo</a>
+    </footer>
+
+    <a class="zap" href="https://wa.me/5537999174294?text=Ol%C3%A1%20Stef%C3%A2nia%2C%20vi%20seu%20site%20e%20quero%20agendar%20uma%20maquiagem." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.34A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.03.8.81-2.95-.2-.3a8.2 8.2 0 1 1 6.9 3.78Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.55 11 11 0 0 0 4.2 3.7c1.56.67 2.17.73 2.95.61.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+    </a>
+
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
